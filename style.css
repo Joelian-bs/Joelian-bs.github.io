@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+#meeting-list {
+    list-style: none;
+    padding: 0;
+}
+
+#meeting-list li {
+    background: #e9ecef;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#meeting-list li:hover {
+    background: #dee2e6;
+}
+
+.meeting-done {
+    background-color: #d4edda !important; /* Warna hijau untuk yang selesai */
+    color: #155724;
+}
+
+.meeting-done .status-icon {
+    color: #28a745; /* Warna centang */
+    font-weight: bold;
+}
+
+.status-icon {
+    font-size: 1.5em;
+    width: 30px;
+    text-align: center;
+}
